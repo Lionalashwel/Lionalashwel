@@ -7,9 +7,9 @@
 </h1>
 
 <h5 align="center">
-  <code><a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/" title="LinkedIn Profile">💼 LinkedIn</a></code>
-  <code><a href="https://github.com/YOUR_GITHUB_USERNAME" title="GitHub Profile">🐙 GitHub</a></code>
-  <code><a href="mailto:YOUR_EMAIL@gmail.com" title="Email">✉️ Email</a></code>
+  <code><a href="https://www.linkedin.com/in/ali-ahmed-al-ashwel-b971b0399‏" title="LinkedIn Profile">💼 LinkedIn</a></code>
+  <code><a href="https://github.com/Lionalashwel" title="GitHub Profile">🐙 GitHub</a></code>
+  <code><a href="mailto:alashwelaliahmed@gmail.com" title="Email">✉️ Email</a></code>
 </h5>
 <br>
 <p align="center">
